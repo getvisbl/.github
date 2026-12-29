@@ -1,6 +1,6 @@
 <a href="https://getvisbl.com"><img src="https://raw.githubusercontent.com/getvisbl/.github/main/profile/banner.png" alt="GetVisbl: a website built for what comes next. Website design and build, optional website care and search support."></a>
 
-# A website built for what comes next
+# Website design, builds and optional care
 
 GetVisbl designs and builds websites for businesses, with optional care as the business changes.
 
